@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+cookies*.json
+cf_cookies_x.json
+credentials.txt
+x_key.json
